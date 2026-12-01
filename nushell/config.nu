@@ -2,7 +2,7 @@ use std/util "path add"
 
 $env.LANG = "en_US.UTF-8"
 $env.LC_CTYPE = "en_US.UTF-8"
-$env.EDITOR = "nvim"
+$env.EDITOR = "hx"
 $env.TERM = "xterm-256color"
 $env.GPG_TTY = (tty)
 $env.PINENTRY_USER_DATA = "USE_CURSES=1"
