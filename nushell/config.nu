@@ -11,6 +11,8 @@ $env.config.edit_mode = 'vi'
 $env.config.buffer_editor = 'nvim'
 $env.config.show_banner = false
 
+$env.HELIX_RUNTIME = "~/code/helix/runtime"
+
 const NODE_VERSION = "v20.19.0"
 
 path add "/opt/homebrew/bin"
