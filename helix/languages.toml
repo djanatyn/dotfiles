@@ -1,0 +1,12 @@
+[language-server.czsls]
+command = "czsls"
+environment = { RUSTUP_TOOLCHAIN = "nightly" }
+
+[[language]]
+name = "cargo-script"
+language-id = "cargoscript"
+scope = "source.rust"
+grammar = "rust"
+file-types = [{ glob = "**/day*/day*.rs" }] # advent of code 2026
+language-servers = ["czsls"]
+indent = { tab-width = 4, unit = "    " }

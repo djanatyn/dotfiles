@@ -16,6 +16,7 @@ stow sounds -t $HOME/.local/share/sounds
 stow git -t $HOME/.config/git
 stow opencode -t $HOME/.config/opencode
 stow atuin -t $HOME/.config/atuin
+stow helix -t $HOME/.config/helix
 
 # macos configuration
 stow nushell -t `~/Library/Application Support/nushell`

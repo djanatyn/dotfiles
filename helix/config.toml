@@ -1,0 +1,7 @@
+theme = "adwaita-dark"
+
+[editor]
+line-number = "relative"
+
+[keys.normal]
+C-g = ':sh tmux popup -E -d "%sh{dirname -- "%{file_path_absolute}"}" -w 80%% -h 80%% gitu'

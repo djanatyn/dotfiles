@@ -8,7 +8,7 @@ $env.GPG_TTY = (tty)
 $env.PINENTRY_USER_DATA = "USE_CURSES=1"
 
 $env.config.edit_mode = 'vi'
-$env.config.buffer_editor = 'nvim'
+$env.config.buffer_editor = 'hx'
 $env.config.show_banner = false
 
 $env.HELIX_RUNTIME = "~/code/helix/runtime"
