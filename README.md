@@ -5,7 +5,6 @@ managed with stow
 # usage
 ```
 # home configuration
-stow nvim -t $HOME
 stow tmux -t $HOME
 stow emacs -t $HOME
 
