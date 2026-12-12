@@ -1,7 +1,9 @@
-theme = "adwaita-dark"
+theme = "ashokai_urple"
 
 [editor]
 line-number = "relative"
 
 [keys.normal]
 C-g = ':sh tmux popup -E -d "%sh{dirname -- "%{file_path_absolute}"}" -w 80%% -h 80%% gitu'
+j = "move_line_down"
+k = "move_line_up"
